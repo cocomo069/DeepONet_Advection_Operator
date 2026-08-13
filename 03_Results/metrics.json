@@ -1,0 +1,11 @@
+{
+  "project": "03_DeepONet_Advection",
+  "seed": 2,
+  "sensors": 32,
+  "latent_p": 32,
+  "train_functions": 96,
+  "total_adam_steps": 1400,
+  "test_rel_l2": 0.1359,
+  "test_R2": 0.9815,
+  "final_loss": 0.002231
+}
